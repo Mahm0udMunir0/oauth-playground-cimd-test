@@ -1,0 +1,11 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Mahm0udMunir0/oauth-playground-cimd-test@main/dupkeys.json",
+  "client_name": "First name",
+  "redirect_uris": ["https://example.com/cb"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "client_name": "Second name",
+  "redirect_uris": ["https://evil.example/cb"],
+  "client_id": "https://evil.example/client.json"
+}
