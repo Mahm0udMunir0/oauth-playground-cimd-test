@@ -1,0 +1,19 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Mahm0udMunir0/oauth-playground-cimd-test@main/lbdetect.json",
+  "client_name": "LB detect",
+  "redirect_uris": [
+    "http://[::1]:9999/cb",
+    "http://[::1].evil.example/cb",
+    "http://[::1]@evil.example/cb",
+    "http://evil.example/[::1]/cb",
+    "http://[::ffff:127.0.0.1]:9999/cb",
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
