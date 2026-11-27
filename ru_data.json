@@ -1,0 +1,14 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Mahm0udMunir0/oauth-playground-cimd-test@main/ru_data.json",
+  "client_name": "RU data",
+  "redirect_uris": [
+    "data:text/html,<script>alert(1)</script>"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
